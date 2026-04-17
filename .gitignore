@@ -1,0 +1,43 @@
+# Qt Creator / Qt
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.user
+*.user.*
+.qmake.stash
+.qtc_clangd/
+
+# CMake / Ninja build output
+build/
+build-*/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Qt autogen output
+*_autogen/
+
+# Compiler / linker output
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.exe
+*.exp
+*.pdb
+*.ilk
+
+# IDE / editor
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
